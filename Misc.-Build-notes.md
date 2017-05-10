@@ -1,3 +1,7 @@
+How to test an archive build: https://developer.apple.com/library/ios/qa/qa1764/_index.html.  Dist certificate seems to be MFBDistW9A.
+Note: to debug using no http, set NSExceptionAllowsInsecureHTTPLoads to True in info.plist.
+Provisioning help seems to be at https://developer.apple.com/library/ios/qa/qa1814/_index.html
+
 WANT THE APPID OF MM28ESNW9A (*), NOT 99X7N8Z9WP (com.myflightbook.myflightbookiphone), WHICH MEANS  THE DIST CERTIFICATE XC:*, NOT XC: com.myflightbook.myflightbookiphone
 
 AIRPORTS
