@@ -8,7 +8,7 @@ New since 2.9.7.1:
  - Round auto-detected night to nearest tenth of an hour, if appropriate.
  - DefaultImage for an aircraft
  - Approach helper.
- - Press-and-hold to append an ad-hoc location in map view. (Stuart Rauh)
+ - Press-and-hold to append an ad-hoc location in map view.
  - Fixed a crash where video didn't work (because we weren't asking permission to use the microphone)
  - Show "noimage" when there is no image for a flight or aircraft
  - press-and-hold on total to display a time calculator for adding up different segments
@@ -25,11 +25,6 @@ New since 2.9.6:
  - Fix a crash when using the camera
  - Upgraded swift code
  - Search for airports from within visited airports.
-
-
-How to test an archive build: https://developer.apple.com/library/ios/qa/qa1764/_index.html.  Dist certificate seems to be MFBDistW9A.
-Note: to debug using no http, set NSExceptionAllowsInsecureHTTPLoads to True in info.plist.
-Provisioning help seems to be at https://developer.apple.com/library/ios/qa/qa1814/_index.html
 
 New since 2.9.5:
  - improved watchkit communications?
