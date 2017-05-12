@@ -2,6 +2,7 @@ Welcome to the MyFlightbookiOS wiki!
 New since 3.0.1:
  - Option to show/hide images for flights.
  - truncate seconds in datetimes for cleaner math
+ - 24-hour mode for datepicker when using UTC (vs. local time)
 
 New since 2.9.7.1:
  - Updated webservice (enables clickable totals for types, updated flightquery stuff, removed a bunch of obsolete calls).
