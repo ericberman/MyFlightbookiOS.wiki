@@ -1,4 +1,8 @@
 Welcome to the MyFlightbookiOS wiki!
+
+In progress for whatever is after 3.0.1:
+ - Search for flights that have associated images.
+
 New since 3.0.1:
  - Option to show/hide images for flights.
  - truncate seconds in datetimes for cleaner math
