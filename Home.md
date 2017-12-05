@@ -1,7 +1,23 @@
 Welcome to the MyFlightbookiOS wiki!
 
-In progress for whatever is after 3.0.1:
+Since 3.0.7:
+ - Repeat and Repeat+Reverse a flight
+ - New Approach types
+ - Yet more bug fixes.
+
+In 3.0.7:
+ - Lots of bug fixes, threading issues, handle iOS 11/XCode 9
+ - Update database
+
+In 3.0.2:
  - Search for flights that have associated images.
+ - Switch to proper keyboard (rip out the old hack one)
+ - High-resolution recording
+ - Lots of bugfixes for old code, remove warnings
+ - View signatures for signed flights
+ - Download properties in the background
+ - Updated database
+ - Watch fixes
 
 New since 3.0.1:
  - Option to show/hide images for flights.
