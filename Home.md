@@ -1,9 +1,10 @@
 Welcome to the MyFlightbookiOS wiki!
 
 Since 3.0.7:
- - Repeat and Repeat+Reverse a flight
- - New Approach types
- - Yet more bug fixes.
+ * Repeat and Repeat+Reverse a flight
+ * New Approach types
+ * Bias towards ICAO over FAA identifiers for nearest airport.
+ * Yet more bug fixes.
 
 In 3.0.7:
  - Lots of bug fixes, threading issues, handle iOS 11/XCode 9
