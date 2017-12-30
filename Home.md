@@ -4,6 +4,7 @@ Since 3.0.7:
  * Repeat and Repeat+Reverse a flight
  * New Approach types
  * Bias towards ICAO over FAA identifiers for nearest airport.
+ * Better property sorting
  * Yet more bug fixes.
 
 In 3.0.7:
