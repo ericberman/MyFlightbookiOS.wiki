@@ -1,5 +1,8 @@
 Welcome to the MyFlightbookiOS wiki!
 
+Since 3.1.2:
+ * Search form is just active aircraft by default.
+
 Since 3.0.7:
  * Repeat and Repeat+Reverse a flight
  * New Approach types
