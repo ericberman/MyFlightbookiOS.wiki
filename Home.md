@@ -1,5 +1,18 @@
 Welcome to the MyFlightbookiOS wiki!
 
+New in 3.2 (target release: early May):
+ * Click on currency status for most non-regulatory currency to view details
+ * Support Total Time in search
+ * Added two new AutoTotal options: block time and flight-start-to-engine-end (some military use this)
+ * Support alternative definitions for night time and night landings
+ * Show more information in Recent Flights
+ * Watch app queues flights for later submission
+ * Support for named queries
+ * Press-and-hold on Hobbs Start to pre-fill with best-guess ending hobbs
+ * Add Request Signatures to training
+ * Search Form defaults to only active aircraft
+ * Bug numerous fixes, database updates
+
 Since 3.1.2:
  * Search form is just active aircraft by default.
 
