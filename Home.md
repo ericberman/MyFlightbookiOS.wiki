@@ -11,7 +11,7 @@ New in 3.2 (target release: early May):
  * Press-and-hold on Hobbs Start to pre-fill with best-guess ending hobbs
  * Add Request Signatures to training
  * Search Form defaults to only active aircraft
- * Bug numerous fixes, database updates
+ * Numerous bug fixes, database updates
 
 Since 3.1.2:
  * Search form is just active aircraft by default.
